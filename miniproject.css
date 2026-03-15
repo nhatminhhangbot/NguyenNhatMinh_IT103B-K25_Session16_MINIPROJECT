@@ -1,0 +1,149 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#employee-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+.error-message {
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+    height: 15px;
+}
+
+.actions {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+}
+
+#btn-submit {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btn-cancel {
+    background-color: #9ca3af;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#count-badge {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    border: 1px solid #bfdbfe;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #f9fafb;
+    padding: 15px;
+    text-align: left;
+    border-bottom: 2px solid #edf2f7;
+    color: #4b5563;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.btn-edit {
+    color: #2563eb;
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-weight: 500;
+}
+
+.btn-delete {
+    color: #dc2626;
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+.footer-stats {
+    text-align: right;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6b7280;
+}

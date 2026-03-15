@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Nhân Viên</title>
+    <link rel="stylesheet" href="./miniproject.css">
+</head>
+<body>
+<div class="container">
+    <h2 id="form-title">Thêm Nhân Viên Mới</h2>
+    <form id="employee-form">
+        <input type="hidden" id="edit-id">  
+        <div class="form-group">
+            <label>Họ và tên *</label>
+            <input type="text" id="fullname" placeholder="Nhập họ và tên">
+            <span class="error-message" id="error-fullname"></span>
+        </div>
+        <div class="form-group">
+            <label>Email *</label>
+            <input type="text" id="email" placeholder="vd: ten@gmail.com">
+            <span class="error-message" id="error-email"></span>
+        </div>
+        <div class="form-group">
+            <label>Ngày sinh *</label>
+            <input type="date" id="dob">
+            <span class="error-message" id="error-dob"></span>
+        </div>
+        <div class="form-group">
+            <label>Chức vụ *</label>
+            <select id="position">
+                <option value="">-- Chọn chức vụ --</option>
+                <option value="Nhân viên">Nhân viên</option>
+                <option value="Trưởng nhóm">Trưởng nhóm</option>
+                <option value="Trưởng phòng">Trưởng phòng</option>
+                <option value="Giám đốc">Giám đốc</option>
+            </select>
+            <span class="error-message" id="error-position"></span>
+        </div>
+        <div class="actions">
+            <button type="submit" id="btn-submit">Thêm Nhân Viên</button>
+            <button type="button" id="btn-cancel" style="display: none;">Hủy</button>
+        </div>
+    </form>
+    <div class="list-section">
+        <div class="table-header">
+            <h3>Danh Sách Nhân Viên</h3>
+            <span id="count-badge">0 nhân viên</span>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Họ và tên</th>
+                    <th>Email</th>
+                    <th>Ngày sinh</th>
+                    <th>Chức vụ</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody id="employee-list"></tbody>
+        </table>
+        <p class="footer-stats">Tổng số nhân viên: <span id="total-count">0</span></p>
+    </div>
+</div>
+<script src="miniproject.js"></script>
+</body>
+</html>
